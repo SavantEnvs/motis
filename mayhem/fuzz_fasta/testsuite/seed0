@@ -1,0 +1,40 @@
+[
+  {
+    "description": "FFM HBF zu Gleis 101/102 (S-Bahn)",
+    "equipmentnumber" : 10561326,
+    "geocoordX" : 8.6628995,
+    "geocoordY" : 50.1072933,
+    "operatorname" : "DB InfraGO",
+    "state" : "ACTIVE",
+    "stateExplanation" : "available",
+    "stationnumber" : 1866,
+    "type" : "ELEVATOR",
+    "outOfService": [["2024-07-18T12:00:00Z", "2024-07-19T12:00:00Z"]]
+  },
+  {
+    "description": "FFM HBF zu Gleis 103/104 (S-Bahn)",
+    "equipmentnumber": 10561327,
+    "geocoordX": 8.6627516,
+    "geocoordY": 50.1074549,
+    "operatorname": "DB InfraGO",
+    "state": "ACTIVE",
+    "stateExplanation": "available",
+    "stationnumber": 1866,
+    "type": "ELEVATOR",
+    "outOfService": [
+      ["2024-07-18T11:00:00Z", "2024-07-18T14:00:00Z"],
+      ["2024-07-19T11:00:00Z", "2024-07-19T14:00:00Z"]
+    ]
+  },
+  {
+    "description": "FFM HBF zu Gleis 103/104 (S-Bahn)",
+    "equipmentnumber": 10561327,
+    "geocoordX": 8.6627516,
+    "geocoordY": 50.1074549,
+    "operatorname": "DB InfraGO",
+    "state": "INACTIVE",
+    "stateExplanation": "available",
+    "stationnumber": 1866,
+    "type": "ELEVATOR"
+  }
+]

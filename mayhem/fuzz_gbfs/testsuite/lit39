@@ -1,0 +1,16 @@
+{
+    "data": {
+      "stations": [
+        {
+          "station_id": "station-1",
+          "name": "Station",
+          "lat": 1.0,
+          "lon": 2.0,
+          "station_area": {
+            "type": "MultiPolygon",
+            "coordinates": [[[[1.0, 1.0], [2.0, 2.0]]]]
+          }
+        }
+      ]
+    }
+  }

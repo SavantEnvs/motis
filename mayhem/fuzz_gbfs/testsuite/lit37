@@ -1,0 +1,36 @@
+{
+    "last_updated": 1,
+    "ttl": 60,
+    "version": "2.3",
+    "data": {
+      "stations": [
+        {
+          "station_id": "station-1",
+          "num_bikes_available": 30,
+          "num_docks_available": 0,
+          "is_renting": true,
+          "is_returning": true
+        },
+        {
+          "station_id": "station-2",
+          "num_bikes_available": 3,
+          "num_docks_available": 22,
+          "is_renting": true,
+          "is_returning": true
+        },
+        {
+          "station_id": "station-3",
+          "num_bikes_available": 5,
+          "is_renting": true,
+          "is_returning": true
+        },
+        {
+          "station_id": "station-4",
+          "num_bikes_available": 6,
+          "num_docks_available": 0,
+          "is_renting": true,
+          "is_returning": true
+        }
+      ]
+    }
+  }

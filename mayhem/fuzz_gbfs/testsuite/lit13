@@ -1,0 +1,14 @@
+{
+    "data": {
+      "stations": [
+        {
+          "station_id": "station-1",
+          "num_vehicles_available": 14,
+          "vehicle_types_available": [
+            {"vehicle_type_id": "unknown", "count": 9},
+            {"vehicle_type_id": "bike", "count": 5}
+          ]
+        }
+      ]
+    }
+  }

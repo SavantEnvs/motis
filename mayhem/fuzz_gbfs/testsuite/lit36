@@ -1,0 +1,16 @@
+{
+    "last_updated": 1,
+    "ttl": 60,
+    "version": "2.3",
+    "data": {
+      "stations": [
+        {"station_id": "station-1", "name": "A", "lat": 48.1, "lon": 11.5,
+         "capacity": 20},
+        {"station_id": "station-2", "name": "B", "lat": 48.2, "lon": 11.6,
+         "capacity": 25},
+        {"station_id": "station-3", "name": "C", "lat": 48.3, "lon": 11.7,
+         "capacity": 10},
+        {"station_id": "station-4", "name": "D", "lat": 48.4, "lon": 11.8}
+      ]
+    }
+  }

@@ -1,0 +1,15 @@
+{
+    "version": "2.3",
+    "data": {
+      "stations": [
+        "invalid",
+        {"station_id": "missing-position"},
+        {
+          "station_id": 42,
+          "name": [{"language": "en"}, {"language": "de", "text": 123}],
+          "lat": "48.5",
+          "lon": "11.6"
+        }
+      ]
+    }
+  }

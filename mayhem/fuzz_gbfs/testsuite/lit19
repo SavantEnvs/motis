@@ -1,0 +1,7 @@
+{
+    "data": {
+      "stations": [
+        {"station_id": "station-1", "name": "Station", "lat": 48.1, "lon": 11.2}
+      ]
+    }
+  }

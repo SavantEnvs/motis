@@ -1,0 +1,7 @@
+{
+    "data": {
+      "stations": [
+        {"station_id": "station-1", "num_bikes_available": 5}
+      ]
+    }
+  }

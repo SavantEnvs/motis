@@ -1,0 +1,15 @@
+{
+    "last_updated": 1,
+    "ttl": 60,
+    "version": "2.3",
+    "data": {
+      "stations": [
+        {
+          "station_id": "station-1",
+          "name": "Main Station",
+          "lat": 48.1,
+          "lon": 11.5
+        }
+      ]
+    }
+  }

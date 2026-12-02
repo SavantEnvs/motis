@@ -1,0 +1,13 @@
+{
+    "version": "3.0",
+    "data": {
+      "vehicle_types": [
+        {
+          "vehicle_type_id": "scooter",
+          "form_factor": "scooter_standing",
+          "propulsion_type": "electric",
+          "return_constraint": "free_floating"
+        }
+      ]
+    }
+  }

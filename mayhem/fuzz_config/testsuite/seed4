@@ -1,0 +1,34 @@
+osm: europe-latest.osm.pbf
+tiles:
+  profile: deps/tiles/profile/profile.lua
+timetable:
+  first_day: 2024-10-02
+  num_days: 2
+  tb: false
+  datasets:
+    de:
+      path: delfi.gtfs.zip
+      clasz_bikes_allowed:
+        LONGDISTANCE: false
+        REGIONAL: true
+      clasz_reservation_not_required:
+        COACH: false
+        LONGDISTANCE: true
+      rt:
+        - url: https://stc.traines.eu/mirror/german-delfi-gtfs-rt/latest.gtfs-rt.pbf
+          headers:
+            Authorization: test
+    nl:
+      path: nl.gtfs.zip
+      default_bikes_allowed: false
+      default_cars_allowed: false
+      default_reservation_not_required: true
+      extend_calendar: false
+      rt:
+        - url: https://gtfs.ovapi.nl/nl/trainUpdates.pb
+        - url: https://gtfs.ovapi.nl/nl/tripUpdates.pb
+  assistance_times: assistance.csv
+elevators: false
+street_routing: true
+osr_footpath: true
+geocoding: true

@@ -1,0 +1,3 @@
+street_routing:
+  elevation_data_dir: srtm/
+osm: europe-latest.osm.pbf

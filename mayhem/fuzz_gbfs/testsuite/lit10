@@ -1,0 +1,12 @@
+{
+    "data": {
+      "stations": [
+        {
+          "station_id": "station-1",
+          "num_vehicles_available": "4",
+          "is_renting": "yes",
+          "is_returning": "0"
+        }
+      ]
+    }
+  }

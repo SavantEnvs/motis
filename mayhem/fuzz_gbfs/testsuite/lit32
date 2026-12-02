@@ -1,0 +1,10 @@
+{
+    "last_updated": 1,
+    "ttl": 0,
+    "data": {
+      "bikes": [
+        {"bike_id": "bike-1", "lat": 48.1, "lon": 11.5},
+        {"bike_id": "bike-2", "lat": 48.2, "lon": 11.6}
+      ]
+    }
+  }

@@ -1,0 +1,35 @@
+{
+    "data": {
+      "geofencing_zones": {
+        "type": "FeatureCollection",
+        "features": [
+          "bad",
+          {
+            "type": "Feature",
+            "properties": {"name": "No Rules"},
+            "geometry": {"type": "MultiPolygon", "coordinates": []}
+          },
+          {
+            "type": "Feature",
+            "properties": {
+              "name": "Valid",
+              "rules": [
+                "bad rule",
+                {"vehicle_type_ids": ["unknown"], "ride_allowed": false},
+                {"vehicle_type_ids": ["bike"], "station_parking": true}
+              ]
+            },
+            "geometry": {
+              "type": "MultiPolygon",
+              "coordinates": [[[
+                [11.0, 48.0],
+                [11.1, 48.0],
+                [11.1, 48.1],
+                [11.0, 48.0]
+              ]]]
+            }
+          }
+        ]
+      }
+    }
+  }

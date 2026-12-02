@@ -1,0 +1,12 @@
+{
+    "data": {
+      "vehicles": [
+        {
+          "vehicle_id": "vehicle-1",
+          "lat": 1.1,
+          "lon": 2.1,
+          "vehicle_type_id": "bike"
+        }
+      ]
+    }
+  }

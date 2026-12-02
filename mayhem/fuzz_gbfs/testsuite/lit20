@@ -1,0 +1,16 @@
+{
+    "data": {
+      "vehicles": [
+        {
+          "vehicle_id": "vehicle-1",
+          "station_id": "station-1",
+          "vehicle_type_id": "bike"
+        },
+        {
+          "vehicle_id": "vehicle-2",
+          "station_id": "missing",
+          "vehicle_type_id": "bike"
+        }
+      ]
+    }
+  }

@@ -1,0 +1,23 @@
+{
+    "version": "2.3",
+    "data": {
+      "vehicles": [
+        {
+          "vehicle_id": "vehicle-v3",
+          "bike_id": "vehicle-v2",
+          "lat": 48.3,
+          "lon": 11.4,
+          "vehicle_type_id": "scooter",
+          "is_reserved": false,
+          "is_disabled": false
+        }
+      ],
+      "bikes": [
+        {
+          "bike_id": "bike-v2",
+          "lat": 1.0,
+          "lon": 2.0
+        }
+      ]
+    }
+  }

@@ -1,0 +1,21 @@
+{
+    "data": {
+      "stations": [
+        {
+          "station_id": "returning",
+          "num_bikes_available": 0,
+          "is_renting": true,
+          "is_returning": true
+        },
+        {
+          "station_id": "full",
+          "num_bikes_available": 5,
+          "is_renting": true,
+          "is_returning": true,
+          "vehicle_docks_available": [
+            {"vehicle_type_ids": ["bike"], "count": 0}
+          ]
+        }
+      ]
+    }
+  }

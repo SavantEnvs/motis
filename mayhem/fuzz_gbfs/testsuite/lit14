@@ -1,0 +1,11 @@
+{
+    "data": {
+      "vehicle_types": [
+        {
+          "vehicle_type_id": "bike",
+          "form_factor": "bicycle",
+          "propulsion_type": "human"
+        }
+      ]
+    }
+  }

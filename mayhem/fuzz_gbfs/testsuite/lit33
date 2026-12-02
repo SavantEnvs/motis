@@ -1,0 +1,18 @@
+{
+    "data": {
+      "vehicle_types": [
+        {"vehicle_type_id": "a", "form_factor": "bike",
+         "propulsion_type": "electric_assist", "return_constraint": "any_station"},
+        {"vehicle_type_id": "b", "form_factor": "cargo_bicycle",
+         "propulsion_type": "hybrid", "return_constraint": "roundtrip_station"},
+        {"vehicle_type_id": "c", "form_factor": "car",
+         "propulsion_type": "combustion", "return_constraint": "free_floating"},
+        {"vehicle_type_id": "d", "form_factor": "moped",
+         "propulsion_type": "electric", "return_constraint": "hybrid"},
+        {"vehicle_type_id": "e", "form_factor": "scooter",
+         "propulsion_type": "plug_in_hybrid", "return_constraint": "any_station"},
+        {"vehicle_type_id": "f", "form_factor": "spaceship",
+         "propulsion_type": "warp_drive", "return_constraint": "any_station"}
+      ]
+    }
+  }
